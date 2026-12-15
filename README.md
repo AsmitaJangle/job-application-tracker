@@ -1,16 +1,100 @@
-# React + Vite
+# Job Application Tracker
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A React-based web application designed to help job seekers organize, manage, and track their job applications through an interactive dashboard.
 
-Currently, two official plugins are available:
+## Live Demo
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+**[View Job Application Tracker](https://job-application-tracker-qygkf8f26.vercel.app)**
 
-## React Compiler
+## Project Overview
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+Job Application Tracker provides a centralized platform to manage job applications efficiently. Users can add application details, monitor recruitment progress, schedule follow-ups, and visualize application statistics through an interactive dashboard.
 
-## Expanding the ESLint configuration
+The application helps simplify the job search process by keeping application information organized in one place.
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## Features
+
+- **Dashboard:** View application statistics and track overall progress.
+- **Application Management:** Add, edit, delete, and view application details.
+- **Search:** Find applications by company name or job role.
+- **Status Filtering:** Filter applications by Applied, Interview, Rejected, and Offer.
+- **Follow-up Management:** Set follow-up dates and monitor upcoming and overdue follow-ups.
+- **Interactive Charts:** Visualize application statistics using Recharts.
+- **CSV Import and Export:** Import existing application data and export records to CSV.
+- **Data Persistence:** Store application information using browser Local Storage.
+- **Responsive Design:** Access the application across different screen sizes.
+
+## Technologies Used
+
+| Technology | Purpose |
+|---|---|
+| React.js | Frontend development |
+| JavaScript | Application functionality |
+| HTML5 | Page structure |
+| CSS3 | Styling and responsive design |
+| Vite | Development and build tool |
+| Recharts | Data visualization |
+| Local Storage | Client-side data persistence |
+| Git & GitHub | Version control and source code management |
+| Vercel | Application deployment |
+
+## Installation and Setup
+
+Follow these steps to run the project locally.
+
+### 1. Clone the repository
+
+```bash
+git clone https://github.com/AsmitaJangle/job-application-tracker.git
+```
+
+### 2. Navigate to the project directory
+
+```bash
+cd job-application-tracker
+```
+
+### 3. Install dependencies
+
+```bash
+npm install
+```
+
+### 4. Start the development server
+
+```bash
+npm run dev
+```
+
+Open the local URL displayed in your terminal to view the application.
+
+## Project Structure
+
+```text
+job-application-tracker/
+├── public/
+├── src/
+│   ├── App.jsx
+│   ├── index.css
+│   └── main.jsx
+├── .gitignore
+├── index.html
+├── package.json
+├── package-lock.json
+└── vite.config.js
+```
+
+## Future Enhancements
+
+- Backend integration for persistent cloud storage.
+- User authentication and account management.
+- Email or in-app follow-up reminders.
+- Advanced application analytics.
+
+
+- GitHub: [https://github.com/AsmitaJangle]
+
+
+---
+
+
