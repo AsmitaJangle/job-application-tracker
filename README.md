@@ -92,8 +92,6 @@ job-application-tracker/
 - Advanced application analytics.
 
 
-- GitHub: [https://github.com/AsmitaJangle]
-
 
 ---
 
